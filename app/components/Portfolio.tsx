@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, ExternalLink, Code2, Cpu, Zap } from 'lucide-react';
+import { Github, ExternalLink, Code2, Cpu, Zap, LucideIcon } from 'lucide-react';
 
 interface Project {
   id: string;
@@ -12,7 +12,7 @@ interface Project {
   github?: string;
   demo?: string;
   category: string;
-  icon: any;
+  icon: LucideIcon;
   details: string[];
 }
 

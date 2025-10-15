@@ -59,7 +59,7 @@ export default function About() {
             About <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-            I'm a Computer Engineering major with a passion for robotics and automation.
+            I&apos;m a Computer Engineering major with a passion for robotics and automation.
             Currently seeking internship opportunities to apply my skills in real-world projects.
           </p>
         </motion.div>
@@ -79,8 +79,8 @@ export default function About() {
               high-level AI algorithms, enabling me to tackle complex engineering challenges from multiple angles.
             </p>
             <p className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed">
-              I'm particularly interested in autonomous systems, computer vision, and the intersection of
-              robotics with artificial intelligence. I'm eager to contribute to cutting-edge projects and
+              I&apos;m particularly interested in autonomous systems, computer vision, and the intersection of
+              robotics with artificial intelligence. I&apos;m eager to contribute to cutting-edge projects and
               learn from experienced professionals in the field.
             </p>
           </div>

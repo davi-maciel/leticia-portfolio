@@ -50,7 +50,7 @@ export default function Contact() {
             Get In <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Touch</span>
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-300">
-            Interested in working together? Let's connect!
+            Interested in working together? Let&apos;s connect!
           </p>
         </motion.div>
 
@@ -236,7 +236,7 @@ export default function Contact() {
                   animate={{ opacity: 1, y: 0 }}
                   className="p-4 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded-lg text-center"
                 >
-                  Message sent successfully! I'll get back to you soon.
+                  Message sent successfully! I&apos;ll get back to you soon.
                 </motion.div>
               )}
             </form>
